@@ -3,128 +3,155 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CEEMSA | Empaque y embalaje industrial en México</title>
-<meta name="description" content="CEEMSA: película estirable, flejes, cintas, selladoras y consumibles de empaque industrial. Con Scallet pagas solo la película que consumes.">
+<title>CEEMSA · Película estirable en comodato, medida con Scallet</title>
+<meta name="description" content="Tu película estirable en comodato: llega a tu almacén sin pagarla por adelantado, la medimos con Scallet y la pagas en dos cortes al mes.">
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#0b1f3a; --navy-2:#132c50; --teal:#0f9b8e; --teal-soft:#e6f5f3;
-    --ink:#121826; --muted:#5b6475; --line:#e3e7ee; --bg:#f6f8fb; --white:#fff;
+    --navy:#14213d; --navy-2:#1d2c4f; --cream:#f3f0ea; --paper:#faf8f4;
+    --orange:#ef8354; --rust:#b5390f; --ink:#14213d; --muted:#5d6477; --line:#ddd8ce;
     --wa:#1fa855;
+    --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:16px}
+  body{font-family:Archivo,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px}
   img{max-width:100%;display:block}
   a{color:inherit;text-decoration:none}
-  .wrap{width:min(1160px,92%);margin:0 auto}
-  .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
-  h1,h2,h3{line-height:1.15;letter-spacing:-.02em;color:var(--navy)}
-  h1{font-size:clamp(2.1rem,4.6vw,3.4rem);font-weight:800}
-  h2{font-size:clamp(1.7rem,3.2vw,2.4rem);font-weight:800;margin:.4rem 0 1rem}
-  h3{font-size:1.1rem;font-weight:700}
-  p.lead{font-size:1.12rem;color:var(--muted);max-width:60ch}
-  section{padding:88px 0}
-  .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.4rem;border-radius:10px;font-weight:600;font-size:.98rem;transition:transform .15s,box-shadow .15s,background .15s}
+  .wrap{width:min(1180px,92%);margin:0 auto}
+  section{padding:96px 0}
+  .tag{display:inline-block;font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;background:var(--navy);color:#f3f0ea;padding:.45rem .8rem;border-radius:4px}
+  .tag b{color:var(--orange);font-weight:500;margin-right:.5rem}
+  .kicker{font-family:var(--mono);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--rust)}
+  h1,h2,h3{line-height:1.08;letter-spacing:-.025em;font-weight:800}
+  h1{font-size:clamp(2.3rem,5.2vw,4.1rem)}
+  h2{font-size:clamp(1.8rem,3.6vw,2.8rem);margin:1rem 0 0}
+  h3{font-size:1.3rem}
+  .lead{font-size:1.15rem;color:var(--muted);max-width:62ch}
+  .btn{display:inline-flex;align-items:center;gap:.55rem;padding:.95rem 1.4rem;border-radius:6px;font-weight:700;font-size:1rem;transition:transform .15s,box-shadow .15s}
   .btn:hover{transform:translateY(-1px)}
-  .btn-primary{background:var(--navy);color:#fff}
-  .btn-primary:hover{background:var(--navy-2);box-shadow:0 8px 20px rgba(11,31,58,.18)}
+  .btn svg{width:19px;height:19px;flex:none}
   .btn-wa{background:var(--wa);color:#fff}
-  .btn-wa:hover{box-shadow:0 8px 20px rgba(31,168,85,.25)}
-  .btn-ghost{border:1.5px solid var(--navy);color:var(--navy)}
-  .btn svg{width:18px;height:18px;flex:none}
+  .btn-wa:hover{box-shadow:0 10px 22px rgba(31,168,85,.28)}
+  .btn-line{border:1.5px solid currentColor}
+  .rule{height:3px;border:0;background:var(--rust);margin-bottom:18px}
+  .rule.navy{background:var(--navy)}
 
   /* Header */
-  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header{position:sticky;top:0;z-index:50;background:rgba(243,240,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:1rem}
-  .nav img{height:38px;width:auto}
-  .nav ul{display:flex;gap:1.8rem;list-style:none;font-weight:500;font-size:.95rem}
-  .nav ul a:hover{color:var(--teal)}
-  .nav .tel{font-weight:700;color:var(--navy);white-space:nowrap}
-  @media(max-width:860px){.nav ul{display:none}}
+  .nav img{height:36px;width:auto}
+  .nav ul{display:flex;gap:1.6rem;list-style:none;font-weight:600;font-size:.95rem}
+  .nav ul a:hover{color:var(--rust)}
+  .nav .tel{font-family:var(--mono);font-weight:600;font-size:.95rem;white-space:nowrap}
+  @media(max-width:920px){.nav ul{display:none}}
 
   /* Hero */
-  .hero{background:linear-gradient(180deg,var(--bg),#fff);padding:84px 0 72px}
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-  .hero .lead{margin:1.2rem 0 2rem}
+  .hero{background:var(--navy);color:var(--cream);padding:96px 0 104px;position:relative;overflow:hidden}
+  .hero .kicker{color:var(--orange)}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:end}
+  .hero .bar{width:92px;height:5px;background:var(--rust);margin:28px 0 26px}
+  .hero h1 em{font-style:normal;color:var(--orange)}
+  .hero .lead{color:#c9cbd3;margin:26px 0 34px}
   .cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
-  .hero-card{background:var(--navy);color:#fff;border-radius:20px;padding:34px;position:relative;overflow:hidden}
-  .hero-card:after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(15,155,142,.25)}
-  .hero-card .big{font-size:3.4rem;font-weight:800;line-height:1;color:#7fe0d5;letter-spacing:-.03em}
-  .hero-card p{color:#cfd8e6;margin-top:.6rem}
-  .hero-card ul{list-style:none;margin-top:1.4rem;display:grid;gap:.7rem;position:relative;z-index:1}
-  .hero-card li{display:flex;gap:.6rem;align-items:flex-start;font-size:.96rem}
-  .hero-card li:before{content:"✓";color:#7fe0d5;font-weight:800}
-  @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+  .hero .btn-line{color:var(--cream)}
+  .comodato{background:var(--cream);color:var(--navy);border-radius:8px;padding:30px}
+  .comodato .kicker{color:var(--rust)}
+  .comodato .big{font-size:3.1rem;font-weight:900;letter-spacing:-.03em;line-height:1;margin:.6rem 0 .4rem}
+  .comodato p{color:var(--muted);font-size:.98rem}
+  .comodato ul{list-style:none;margin-top:18px;border-top:1px solid var(--line)}
+  .comodato li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+  .comodato li span:first-child{font-family:var(--mono);color:var(--rust);font-weight:600}
+  @media(max-width:940px){.hero-grid{grid-template-columns:1fr}}
 
-  /* Scallet */
-  .scallet{background:var(--navy);color:#fff}
-  .scallet h2{color:#fff}
-  .scallet .lead{color:#c3cde0}
-  .scallet-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
-  .step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:26px}
-  .step .n{font-weight:800;color:#7fe0d5;font-size:.85rem;letter-spacing:.12em}
-  .step h3{color:#fff;margin:.5rem 0 .4rem}
-  .step p{color:#c3cde0;font-size:.95rem}
-  .stat-band{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;background:var(--teal);border-radius:18px;padding:30px 34px}
-  .stat-band .big{font-size:clamp(2.2rem,4vw,3rem);font-weight:800;line-height:1}
-  .stat-band p{max-width:52ch;color:#eafffb}
-  @media(max-width:960px){.scallet-grid{grid-template-columns:1fr 1fr}}
-  @media(max-width:560px){.scallet-grid{grid-template-columns:1fr}}
+  /* Quienes */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:44px}
+  .two p{color:var(--muted);margin-top:.6rem}
+  .two h3{font-size:1.9rem;margin-top:.3rem}
+  .promise{margin-top:40px;background:var(--navy);color:var(--cream);border-radius:8px;padding:26px 30px;font-weight:700;font-size:1.2rem}
+  @media(max-width:760px){.two{grid-template-columns:1fr}}
 
-  /* Productos */
-  .head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
-  .products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
-  .card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
-  .card:hover{box-shadow:0 14px 30px rgba(11,31,58,.08);transform:translateY(-2px)}
-  .card .ph{aspect-ratio:4/4;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:16px}
-  .card .ph img{max-height:100%;object-fit:contain}
-  .card .ph.feature{background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;text-align:center;flex-direction:column;gap:.4rem}
-  .card .ph.feature b{font-size:1.5rem;font-weight:800}
-  .card .body{padding:18px;display:flex;flex-direction:column;gap:.4rem;flex:1}
-  .card .body p{color:var(--muted);font-size:.92rem;flex:1}
-  .card .quote{margin-top:.6rem;font-weight:600;color:var(--teal);font-size:.92rem}
-  .card .quote:hover{text-decoration:underline}
-  @media(max-width:1000px){.products{grid-template-columns:repeat(3,1fr)}}
-  @media(max-width:760px){.products{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:460px){.products{grid-template-columns:1fr}}
+  /* Que hacemos */
+  .what{background:var(--paper)}
+  .three{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:44px}
+  .three .n{font-family:var(--mono);color:var(--rust);font-size:.9rem}
+  .three h3{margin:.35rem 0 .5rem;font-size:1.45rem}
+  .three p{color:var(--muted)}
+  .timeline{margin-top:44px;background:var(--navy);color:var(--cream);border-radius:8px;padding:28px 30px}
+  .timeline .kicker{color:var(--orange)}
+  .tl{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:18px}
+  .tl div{border-left:3px solid var(--orange);padding-left:16px}
+  .tl b{display:block;font-family:var(--mono);font-size:1.05rem;letter-spacing:.04em}
+  .tl span{color:#c9cbd3}
+  @media(max-width:860px){.three,.tl{grid-template-columns:1fr}}
 
-  /* Líneas */
-  .lines{background:var(--bg)}
-  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;font-size:.93rem;font-weight:500}
-  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
-  .pillar{background:#fff;border-radius:16px;padding:28px;border:1px solid var(--line)}
-  .pillar .ico{width:44px;height:44px;border-radius:12px;background:var(--teal-soft);color:var(--teal);display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px}
-  .pillar p{color:var(--muted);font-size:.95rem;margin-top:.4rem}
-  @media(max-width:860px){.pillars{grid-template-columns:1fr}}
+  /* Como */
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:48px;counter-reset:s}
+  .fstep{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:26px 22px;position:relative}
+  .fstep svg{width:64px;height:64px;margin-bottom:16px}
+  .fstep h3{font-size:1.15rem}
+  .fstep h3 span{color:var(--rust);font-family:var(--mono);font-weight:600;margin-right:.35rem}
+  .fstep p{color:var(--muted);font-size:.95rem;margin-top:.45rem}
+  @media(max-width:960px){.flow{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.flow{grid-template-columns:1fr}}
+
+  /* Resultados */
+  .results{background:var(--paper)}
+  .res-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;margin-top:40px;align-items:stretch}
+  .res-table .head{background:var(--rust);color:#fff;font-family:var(--mono);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;padding:12px 16px}
+  .res-row{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;padding:16px;border-bottom:1px solid var(--line)}
+  .res-row .v{font-family:var(--mono);font-size:2rem;color:var(--rust);font-weight:500}
+  .res-row .t{font-weight:700}
+  .surtido{background:var(--navy);color:var(--cream);border-radius:8px;padding:30px}
+  .surtido .kicker{color:var(--orange)}
+  .surtido .v{font-family:var(--mono);font-size:3.6rem;line-height:1;margin-top:22px}
+  .surtido p{color:#c9cbd3}
+  .pilot{margin-top:14px;color:var(--muted)}
+  .pilot b{color:var(--ink)}
+  .range{margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px;border:2px solid var(--navy);border-radius:8px;padding:24px 28px}
+  .range .v{font-size:clamp(2.2rem,4vw,3rem);font-weight:900;letter-spacing:-.03em;color:var(--rust)}
+  .range p{max-width:60ch;color:var(--muted)}
+  @media(max-width:900px){.res-grid{grid-template-columns:1fr}}
+
+  /* Requisitos */
+  .req{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:40px}
+  .req .head{font-family:var(--mono);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;padding:12px 16px;background:var(--navy)}
+  .req .head.rust{background:var(--rust)}
+  .req .row{display:flex;gap:18px;align-items:baseline;padding:16px 4px;border-bottom:1px solid var(--line);font-weight:700;font-size:1.08rem}
+  .req .row span{font-family:var(--mono);color:var(--rust);font-weight:500}
+  @media(max-width:760px){.req{grid-template-columns:1fr}}
 
   /* Contacto */
-  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
-  .contact-list{list-style:none;margin-top:28px;display:grid;gap:14px}
-  .contact-list a{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:14px;font-weight:600}
-  .contact-list a:hover{border-color:var(--teal)}
-  .contact-list small{display:block;font-weight:500;color:var(--muted);font-size:.82rem}
-  .contact-list .ic{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--teal-soft);color:var(--teal);flex:none}
-  .contact-list .ic svg{width:20px;height:20px}
-  form{background:var(--bg);border-radius:18px;padding:30px;display:grid;gap:14px}
-  label{font-size:.85rem;font-weight:600;color:var(--navy)}
-  input,select,textarea{width:100%;margin-top:6px;padding:.8rem .9rem;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
-  input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);border-color:transparent}
+  .contact{background:var(--navy);color:var(--cream)}
+  .contact .kicker{color:var(--orange)}
+  .contact .lead{color:#c9cbd3}
+  .c-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+  .c-list{list-style:none;margin-top:30px;display:grid;gap:12px}
+  .c-list a{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid rgba(243,240,234,.18);border-radius:8px;font-weight:700;font-size:1.05rem}
+  .c-list a:hover{border-color:var(--orange)}
+  .c-list small{display:block;font-family:var(--mono);font-weight:400;color:#9fa4b3;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase}
+  .c-list .ic{width:42px;height:42px;border-radius:6px;display:flex;align-items:center;justify-content:center;background:rgba(239,131,84,.15);color:var(--orange);flex:none}
+  .c-list .ic svg{width:20px;height:20px}
+  form{background:var(--cream);color:var(--ink);border-radius:8px;padding:30px;display:grid;gap:14px}
+  label{font-size:.85rem;font-weight:700}
+  input,textarea{width:100%;margin-top:6px;padding:.8rem .9rem;border:1px solid var(--line);border-radius:6px;font:inherit;font-size:1rem;background:#fff;color:var(--ink)}
+  input:focus,textarea:focus{outline:2px solid var(--orange);border-color:transparent}
   .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   form .note{font-size:.82rem;color:var(--muted)}
-  @media(max-width:860px){.contact-grid{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+  form .btn-line{color:var(--navy);background:none;cursor:pointer;font-family:inherit}
+  form .btn-wa{border:0;cursor:pointer;font-family:inherit}
+  @media(max-width:860px){.c-grid{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
 
-  footer{background:var(--navy);color:#c3cde0;padding:44px 0 30px;font-size:.92rem}
-  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
-  .foot img{height:34px;filter:brightness(0) invert(1)}
-  .foot a:hover{color:#fff}
-  .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:18px;font-size:.82rem}
+  footer{background:#0e182e;color:#9fa4b3;padding:30px 0;font-size:.9rem}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+  .foot .brand{font-weight:800;color:var(--cream)}
+  .foot .brand span{color:var(--orange)}
+  .foot a:hover{color:var(--cream)}
 
-  .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+  .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.2)}
   .wa-float svg{width:30px;height:30px;fill:#fff}
 </style>
 </head>
@@ -132,11 +159,12 @@
 
 <header>
   <div class="wrap nav">
-    <a href="#inicio" aria-label="CEEMSA, inicio"><img src="img/logo.png" alt="CEEMSA" width="112" height="38"></a>
+    <a href="#inicio" aria-label="CEEMSA, inicio"><img src="img/logo.png" alt="CEEMSA" width="106" height="36"></a>
     <ul>
-      <li><a href="#scallet">Scallet</a></li>
-      <li><a href="#productos">Productos</a></li>
-      <li><a href="#lineas">Líneas</a></li>
+      <li><a href="#quienes">Quiénes somos</a></li>
+      <li><a href="#comodato">Comodato</a></li>
+      <li><a href="#como">Cómo funciona</a></li>
+      <li><a href="#resultados">Resultados</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
     <a class="tel" href="tel:+525540442136">55 4044 2136</a>
@@ -148,142 +176,151 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow">Empaque y embalaje industrial</div>
-        <h1>Consumibles de empaque para tu operación, sin quedarte corto y sin cargar inventario.</h1>
-        <p class="lead">En CEEMSA surtimos película estirable, flejes, cintas, selladoras y todo lo que tu línea de empaque necesita. Con Scallet, la película la pagas por lo que realmente consumes.</p>
+        <div class="kicker">Película estirable en comodato · Scallet / CEEMSA</div>
+        <div class="bar"></div>
+        <h1>Tu película estirable, <em>en comodato</em>, medida en tu almacén y surtida antes de que se acabe.</h1>
+        <p class="lead">La película llega a tu almacén sin que la pagues por adelantado. Con Scallet medimos cuánto consumes y tú pagas solo lo que usaste, en dos cortes al mes. Liberamos tu flujo y nunca te quedas sin playo.</p>
         <div class="cta-row">
-          <a class="btn btn-wa" href="https://wa.me/525540442136?text=Hola%20Alejandro%2C%20quiero%20una%20cotizaci%C3%B3n%20de%20CEEMSA" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
-            Cotizar por WhatsApp
+          <a class="btn btn-wa" href="https://wa.me/525540442136?text=Hola%20Alejandro%2C%20me%20interesa%20la%20pel%C3%ADcula%20estirable%20en%20comodato" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+            Quiero mi película en comodato
           </a>
-          <a class="btn btn-ghost" href="#productos">Ver productos</a>
+          <a class="btn btn-line" href="#como">Cómo funciona</a>
         </div>
       </div>
-      <aside class="hero-card" aria-label="Scallet en números">
-        <div class="eyebrow" style="color:#7fe0d5">Película estirable con Scallet</div>
-        <div class="big" style="margin-top:.8rem">7–20%</div>
-        <p>menos compra de película en nuestros clientes con Scallet.</p>
+      <aside class="comodato" aria-label="Así pagas tu película">
+        <div class="kicker">Así pagas tu película</div>
+        <div class="big">$0</div>
+        <p>por adelantado. El inventario de película vive en tu almacén y es nuestro hasta que lo usas.</p>
         <ul>
-          <li>Pagas cada 15 días solo lo que consumiste</li>
-          <li>La película queda en tu planta en comodato: no inmovilizas capital</li>
-          <li>Nunca te quedas sin película: el reabasto llega antes de que se acabe</li>
+          <li><span>Día 15</span><span>Primer corte y factura</span></li>
+          <li><span>Día 30</span><span>Pagas la 1.ª factura · 2.º corte</span></li>
+          <li><span>Día 45</span><span>Pagas la 2.ª factura</span></li>
         </ul>
       </aside>
     </div>
   </section>
 
-  <section class="scallet" id="scallet">
+  <section id="quienes">
     <div class="wrap">
-      <div class="eyebrow" style="color:#7fe0d5">Scallet · Tecnología IoT y software</div>
-      <h2>Película estirable que se mide sola.</h2>
-      <p class="lead">Scallet es una tarima inteligente que pesa tu película estirable en cada turno. Ya no dependes de que alguien cuente rollos ni de que el reporte llegue a tiempo a compras: el dato sale directo de la tarima.</p>
-
-      <div class="scallet-grid">
-        <div class="step"><div class="n">01</div><h3>Instalamos la tarima</h3><p>Colocamos la tarima Scallet con tu película en tu planta. La película es nuestra hasta que la usas.</p></div>
-        <div class="step"><div class="n">02</div><h3>Se pesa cada turno</h3><p>La tarima registra cuánta película sale y quién la consume, turno por turno.</p></div>
-        <div class="step"><div class="n">03</div><h3>Reporte quincenal</h3><p>Cada 15 días recibes tu reporte de consumo, promedios diarios y la fecha estimada de reabasto.</p></div>
-        <div class="step"><div class="n">04</div><h3>Pagas solo lo usado</h3><p>Facturamos únicamente lo que consumiste. Sin pedidos mínimos, sin inventario parado.</p></div>
-      </div>
-
-      <div class="stat-band">
-        <div class="big">7% a 20%</div>
-        <p>Es lo que nuestros clientes con Scallet han dejado de comprar en película estirable al ver exactamente dónde y cuánto se consume.</p>
-        <a class="btn" style="background:#fff;color:var(--navy)" href="https://wa.me/525540442136?text=Hola%20Alejandro%2C%20quiero%20saber%20m%C3%A1s%20de%20Scallet" target="_blank" rel="noopener">Quiero Scallet en mi planta</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="productos">
-    <div class="wrap">
-      <div class="head-row">
+      <span class="tag"><b>1</b>Quiénes somos</span>
+      <h2>Una distribuidora de empaque que desarrolló su propia tecnología.</h2>
+      <div class="two">
         <div>
-          <div class="eyebrow">Catálogo CEEMSA</div>
-          <h2>Nuestros productos</h2>
+          <hr class="rule navy">
+          <div class="kicker">Desde 2022</div>
+          <h3>CEEMSA</h3>
+          <p>Comercializadora de empaque y embalaje. Distribución consultiva de película estirable para la industria.</p>
         </div>
-        <p class="lead" style="max-width:44ch">¿No ves lo que buscas? Escríbenos: si es para empaque o embalaje, te lo conseguimos.</p>
+        <div>
+          <hr class="rule">
+          <div class="kicker">Nació dentro de CEEMSA</div>
+          <h3>Scallet</h3>
+          <p>Tecnología IoT (internet de las cosas) y software que mide el inventario de película en el almacén de nuestros aliados. Desarrollada con el Instituto de Desarrollo de Robótica.</p>
+        </div>
       </div>
-
-      <div class="products">
-        <article class="card">
-          <div class="ph feature"><b>Película estirable</b><span>Manual y para máquina</span></div>
-          <div class="body"><h3>Película estirable (playo)</h3><p>Para emplayar tarimas a mano o con máquina. Disponible con Scallet: pagas solo lo que consumes.</p><a class="quote" data-producto="Película estirable" href="#contacto">Cotizar →</a></div>
-        </article>
-        <article class="card">
-          <div class="ph"><img src="img/cinta.png" alt="Cinta adhesiva para empaque" loading="lazy"></div>
-          <div class="body"><h3>Cintas adhesivas</h3><p>Cinta canela, transparente e impresa, con sus aplicadores.</p><a class="quote" data-producto="Cintas adhesivas" href="#contacto">Cotizar →</a></div>
-        </article>
-        <article class="card">
-          <div class="ph"><img src="img/maquina-arco.png" alt="Máquina automática de arco" loading="lazy"></div>
-          <div class="body"><h3>Máquina automática de arco</h3><p>Flejadora automática para líneas de empaque de alto volumen.</p><a class="quote" data-producto="Máquina automática de arco" href="#contacto">Cotizar →</a></div>
-        </article>
-        <article class="card">
-          <div class="ph"><img src="img/maquina-semi.png" alt="Máquina flejadora semiautomática" loading="lazy"></div>
-          <div class="body"><h3>Máquina semiautomática</h3><p>Flejadora semiautomática para operaciones medianas.</p><a class="quote" data-producto="Máquina semiautomática" href="#contacto">Cotizar →</a></div>
-        </article>
-        <article class="card">
-          <div class="ph"><img src="img/selladora.png" alt="Selladora" loading="lazy"></div>
-          <div class="body"><h3>Selladora</h3><p>Selladora para cierre de cajas y operaciones de empaque.</p><a class="quote" data-producto="Selladora" href="#contacto">Cotizar →</a></div>
-        </article>
-        <article class="card">
-          <div class="ph"><img src="img/kit-poliester.png" alt="Kit para fleje de poliéster" loading="lazy"></div>
-          <div class="body"><h3>Kit para fleje de poliéster</h3><p>Fleje, sellos y herramienta para flejar con poliéster.</p><a class="quote" data-producto="Kit para fleje de poliéster" href="#contacto">Cotizar →</a></div>
-        </article>
-        <article class="card">
-          <div class="ph"><img src="img/kit-acero.png" alt="Kit para fleje de acero" loading="lazy"></div>
-          <div class="body"><h3>Kit para fleje de acero</h3><p>Acero pavonado, galvanizado o inoxidable, con sellos y herramienta.</p><a class="quote" data-producto="Kit para fleje de acero" href="#contacto">Cotizar →</a></div>
-        </article>
-        <article class="card">
-          <div class="ph"><img src="img/sello-cascabel.png" alt="Sello cascabel" loading="lazy"></div>
-          <div class="body"><h3>Sello cascabel</h3><p>Sello para aplicaciones de fleje.</p><a class="quote" data-producto="Sello cascabel" href="#contacto">Cotizar →</a></div>
-        </article>
-        <article class="card">
-          <div class="ph"><img src="img/porta-rollo.png" alt="Porta rollo para fleje" loading="lazy"></div>
-          <div class="body"><h3>Porta rollo para fleje</h3><p>Despachador para trabajar el fleje de forma segura y ordenada.</p><a class="quote" data-producto="Porta rollo para fleje" href="#contacto">Cotizar →</a></div>
-        </article>
-        <article class="card">
-          <div class="ph"><img src="img/bolsa-packing.png" alt="Bolsa packing list" loading="lazy"></div>
-          <div class="body"><h3>Bolsa packing list</h3><p>Bolsa autoadherible para documentos de embarque.</p><a class="quote" data-producto="Bolsa packing list" href="#contacto">Cotizar →</a></div>
-        </article>
-      </div>
+      <div class="promise">La idea nació de una promesa: que ningún aliado se quede sin película estirable.</div>
     </div>
   </section>
 
-  <section class="lines" id="lineas">
+  <section class="what" id="comodato">
     <div class="wrap">
-      <div class="eyebrow">Todo para tu línea de empaque</div>
-      <h2>Líneas que manejamos</h2>
-      <div class="chips">
-        <span class="chip">Película estirable</span>
-        <span class="chip">Flejes</span>
-        <span class="chip">Sellos para flejes</span>
-        <span class="chip">Cintas adhesivas</span>
-        <span class="chip">Aplicadores de cinta</span>
-        <span class="chip">Aplicadores para embalaje</span>
-        <span class="chip">Bolsas</span>
-        <span class="chip">Sellos de seguridad</span>
-        <span class="chip">Movimiento de material</span>
-        <span class="chip">Máquinas para fleje</span>
-        <span class="chip">Bobina blanca</span>
-        <span class="chip">Esquineros y tubos de cartón</span>
-        <span class="chip">Herramientas para fleje</span>
-        <span class="chip">Kits de fleje de poliéster y acero</span>
+      <span class="tag"><b>2</b>Qué hacemos</span>
+      <h2>Liberamos tu flujo: tu película llega en comodato y la pagas en dos cortes al mes.</h2>
+      <div class="three">
+        <div><hr class="rule"><div class="n">01</div><h3>Comodato</h3><p>El inventario de película llega a tu almacén sin que lo pagues por adelantado. No inmovilizas capital en playo.</p></div>
+        <div><hr class="rule"><div class="n">02</div><h3>Medimos</h3><p>Por minuto, hora o turno. Recibes tu reporte de consumo diario, cada ciertos días o semanal.</p></div>
+        <div><hr class="rule"><div class="n">03</div><h3>Máximos y mínimos</h3><p>Como controlamos tu inventario, lo mantenemos siempre entre máximos y mínimos. Sin compras de pánico.</p></div>
       </div>
-
-      <div class="pillars">
-        <div class="pillar"><div class="ico">01</div><h3>Soluciones integrales</h3><p>Desde la selección del material hasta la entrega en tu planta, cubrimos todo el proceso de empaque y embalaje.</p></div>
-        <div class="pillar"><div class="ico">02</div><h3>Atención personalizada</h3><p>Trabajamos de cerca con cada cliente para entender su operación y surtir exactamente lo que necesita.</p></div>
-        <div class="pillar"><div class="ico">03</div><h3>Tecnología que mide</h3><p>Con Scallet llevamos el control de consumo a la tarima, para que tus decisiones de compra salgan de datos reales.</p></div>
+      <div class="timeline">
+        <div class="kicker">Corte cada 15 días · Factura con crédito a 15 días</div>
+        <div class="tl">
+          <div><b>DÍA 15</b><span>Primer corte y factura</span></div>
+          <div><b>DÍA 30</b><span>Pagas la primera factura · segundo corte</span></div>
+          <div><b>DÍA 45</b><span>Pagas la segunda factura</span></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="contacto">
-    <div class="wrap contact-grid">
+  <section id="como">
+    <div class="wrap">
+      <span class="tag"><b>3</b>Cómo lo hacemos</span>
+      <h2>La tarima pesa, la nube avisa y el camión llega.</h2>
+      <div class="flow">
+        <div class="fstep">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="14" width="12" height="30" rx="3" fill="#dfe3ea" stroke="#9aa6b8"/><rect x="22" y="14" width="12" height="30" rx="3" fill="#dfe3ea" stroke="#9aa6b8"/><rect x="36" y="14" width="12" height="30" rx="3" fill="#dfe3ea" stroke="#9aa6b8"/><rect x="4" y="44" width="48" height="5" rx="1" fill="#c98a4b"/><rect x="6" y="49" width="6" height="5" fill="#a86c35"/><rect x="44" y="49" width="6" height="5" fill="#a86c35"/><rect x="24" y="49" width="10" height="4" rx="1" fill="#14213d"/><path d="M55 30a6 6 0 0 1 0 10M58 27a10 10 0 0 1 0 16" stroke="#ef8354" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+          <h3><span>1</span>La tarima mide</h3><p>La tarima Scallet pesa la película y registra cada consumo, turno por turno.</p>
+        </div>
+        <div class="fstep">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 46h30a10 10 0 0 0 0-20 14 14 0 0 0-27-3 11 11 0 0 0-3 23Z" fill="#14213d"/></svg>
+          <h3><span>2</span>La nube recibe</h3><p>Cada lectura sube a la nube por WiFi. El dato sale directo de la tarima, sin conteos a mano.</p>
+        </div>
+        <div class="fstep">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="16" y="6" width="32" height="52" rx="5" fill="#14213d"/><rect x="20" y="12" width="24" height="40" rx="2" fill="#faf8f4"/><rect x="23" y="38" width="4" height="10" fill="#b5390f"/><rect x="29" y="32" width="4" height="16" fill="#b5390f"/><rect x="35" y="26" width="4" height="22" fill="#b5390f"/><rect x="23" y="16" width="16" height="2" fill="#c9c3b6"/></svg>
+          <h3><span>3</span>Te llega tu reporte</h3><p>Ves cuánto consumes, cuándo y dónde. Detectamos consumos fuera de promedio.</p>
+        </div>
+        <div class="fstep">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="18" width="34" height="24" rx="2" fill="#b5390f"/><rect x="9" y="23" width="6" height="12" fill="#f3e3da"/><rect x="18" y="23" width="6" height="12" fill="#f3e3da"/><rect x="27" y="23" width="6" height="12" fill="#f3e3da"/><path d="M38 26h12l8 8v8H38Z" fill="#14213d"/><rect x="44" y="28" width="7" height="5" fill="#dfe3ea"/><circle cx="14" cy="45" r="5" fill="#14213d"/><circle cx="14" cy="45" r="2" fill="#dfe3ea"/><circle cx="48" cy="45" r="5" fill="#14213d"/><circle cx="48" cy="45" r="2" fill="#dfe3ea"/></svg>
+          <h3><span>4</span>Sale la reentrega</h3><p>Si tu inventario baja del mínimo, el camión sale antes de que te quedes sin película.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="results" id="resultados">
+    <div class="wrap">
+      <span class="tag"><b>4</b>Resultados con nuestros aliados</span>
+      <h2>Con nuestro primer aliado encontramos 20% de compra excedente de película.</h2>
+      <p class="pilot"><b>Piloto:</b> 3 tarimas durante 3 meses, con reportes al final de cada turno y entregas semanales.</p>
+      <div class="res-grid">
+        <div class="res-table">
+          <div class="head">Lo que vio nuestro aliado</div>
+          <div class="res-row"><div class="v">20%</div><div class="t">Compra excedente de película estirable</div></div>
+          <div class="res-row"><div class="v">4.º</div><div class="t">Insumo más importante de su operación (antes estaba fuera del radar)</div></div>
+          <div class="res-row"><div class="v">2</div><div class="t">Consumos fuera de promedio, detectados y reportados</div></div>
+          <div class="res-row"><div class="v">✓</div><div class="t">Ahora compara tarimas emplayadas contra consumo de película</div></div>
+        </div>
+        <div class="surtido">
+          <div class="kicker">En el surtido</div>
+          <div class="v">0</div><p>urgencias</p>
+          <div class="v">100%</div><p>nivel de servicio (SLA): todos los pedidos llegaron sin contratiempos</p>
+        </div>
+      </div>
+      <div class="range">
+        <div class="v">7% a 20%</div>
+        <p>menos compra de película estirable en nuestros aliados con Scallet, al ver exactamente cuánto y dónde se consume.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="requisitos">
+    <div class="wrap">
+      <span class="tag"><b>5</b>Qué necesitamos</span>
+      <h2>Lo que necesitamos de nuestros aliados.</h2>
+      <div class="req">
+        <div>
+          <div class="head">Para que funcione la tecnología</div>
+          <div class="row"><span>01</span>Conexión WiFi</div>
+          <div class="row"><span>02</span>Una ubicación fuera de rack, donde toman los playos</div>
+        </div>
+        <div>
+          <div class="head rust">Para que funcione el servicio</div>
+          <div class="row"><span>03</span>Tu promedio anual de compra de playo</div>
+          <div class="row"><span>04</span>Un contrato de comodato para la tecnología y el producto</div>
+          <div class="row"><span>05</span>Una orden de compra trimestral</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <div class="wrap c-grid">
       <div>
-        <div class="eyebrow">Contacto</div>
-        <h2>Cotiza con nosotros</h2>
-        <p class="lead">Cuéntanos qué necesitas y te contactamos para cotizarte.</p>
-        <ul class="contact-list">
+        <div class="kicker">Contacto</div>
+        <h2>Pon tu película en comodato.</h2>
+        <p class="lead" style="margin-top:1rem">Dinos cuánta película compras al año y te decimos cómo arrancamos.</p>
+        <ul class="c-list">
           <li><a href="https://wa.me/525540442136" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg></span><span><small>WhatsApp</small>55 4044 2136</span></a></li>
           <li><a href="tel:+525540442136"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span><span><small>Teléfono</small>55 4044 2136</span></a></li>
           <li><a href="mailto:alejandro@ceemsa.mx"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><span><small>Correo</small>alejandro@ceemsa.mx</span></a></li>
@@ -295,26 +332,11 @@
           <label>Nombre<input name="nombre" required autocomplete="name"></label>
           <label>Empresa<input name="empresa" autocomplete="organization"></label>
         </div>
-        <label>Producto de interés
-          <select name="producto" id="producto">
-            <option>Película estirable</option>
-            <option>Scallet (película con tarima inteligente)</option>
-            <option>Cintas adhesivas</option>
-            <option>Máquina automática de arco</option>
-            <option>Máquina semiautomática</option>
-            <option>Selladora</option>
-            <option>Kit para fleje de poliéster</option>
-            <option>Kit para fleje de acero</option>
-            <option>Sello cascabel</option>
-            <option>Porta rollo para fleje</option>
-            <option>Bolsa packing list</option>
-            <option>Otro</option>
-          </select>
-        </label>
-        <label>Mensaje<textarea name="mensaje" rows="4" placeholder="Cantidades, medidas, frecuencia de compra…"></textarea></label>
+        <label>¿Cuánta película compras al mes o al año? (aproximado)<input name="volumen" placeholder="Ej. 300 rollos al mes"></label>
+        <label>Mensaje<textarea name="mensaje" rows="4" placeholder="Planta, ciudad, cuántos turnos trabajan…"></textarea></label>
         <div class="cta-row">
-          <button class="btn btn-wa" type="submit" data-via="wa" style="border:0;cursor:pointer">Enviar por WhatsApp</button>
-          <button class="btn btn-ghost" type="submit" data-via="mail" style="background:none;cursor:pointer">Enviar por correo</button>
+          <button class="btn btn-wa" type="submit" data-via="wa">Enviar por WhatsApp</button>
+          <button class="btn btn-line" type="submit" data-via="mail">Enviar por correo</button>
         </div>
         <p class="note">Tu mensaje se abre en WhatsApp o en tu correo para que lo envíes tú. No guardamos tus datos.</p>
       </form>
@@ -324,13 +346,10 @@
 </main>
 
 <footer>
-  <div class="wrap">
-    <div class="foot">
-      <img src="img/logo.png" alt="CEEMSA">
-      <div>Comercializadora de Empaque y Embalaje · Estado de México</div>
-      <div><a href="tel:+525540442136">55 4044 2136</a> · <a href="mailto:alejandro@ceemsa.mx">alejandro@ceemsa.mx</a></div>
-    </div>
-    <div class="copy">© <span id="y">2026</span> CEEMSA. Todos los derechos reservados.</div>
+  <div class="wrap foot">
+    <div class="brand">Scallet <span>/</span> CEEMSA</div>
+    <div>Comercializadora de Empaque y Embalaje · Estado de México</div>
+    <div><a href="tel:+525540442136">55 4044 2136</a> · <a href="mailto:alejandro@ceemsa.mx">alejandro@ceemsa.mx</a> · © <span id="y">2026</span></div>
   </div>
 </footer>
 
@@ -340,13 +359,6 @@
 
 <script>
   document.getElementById('y').textContent = new Date().getFullYear();
-  // "Cotizar" en cada producto: preselecciona el producto en el formulario
-  document.querySelectorAll('.quote').forEach(a => a.addEventListener('click', () => {
-    const sel = document.getElementById('producto');
-    const p = a.dataset.producto;
-    [...sel.options].forEach(o => { if (o.text.startsWith(p)) sel.value = o.text; });
-  }));
-  // Formulario: arma el mensaje y lo abre en WhatsApp o en el correo
   let via = 'wa';
   document.querySelectorAll('#cotizar button').forEach(b => b.addEventListener('click', () => via = b.dataset.via));
   document.getElementById('cotizar').addEventListener('submit', e => {
@@ -355,9 +367,11 @@
     const nombre = (f.get('nombre') || '').trim();
     if (!nombre) { e.target.nombre.focus(); return; }
     const texto = `Hola Alejandro, soy ${nombre}` + (f.get('empresa') ? ` de ${f.get('empresa')}` : '') +
-      `.\nMe interesa: ${f.get('producto')}.` + (f.get('mensaje') ? `\n${f.get('mensaje')}` : '');
+      `.\nMe interesa la película estirable en comodato.` +
+      (f.get('volumen') ? `\nConsumo aproximado: ${f.get('volumen')}.` : '') +
+      (f.get('mensaje') ? `\n${f.get('mensaje')}` : '');
     if (via === 'mail') {
-      location.href = `mailto:alejandro@ceemsa.mx?subject=${encodeURIComponent('Cotización: ' + f.get('producto'))}&body=${encodeURIComponent(texto)}`;
+      location.href = `mailto:alejandro@ceemsa.mx?subject=${encodeURIComponent('Película estirable en comodato')}&body=${encodeURIComponent(texto)}`;
     } else {
       window.open(`https://wa.me/525540442136?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
     }
