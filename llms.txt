@@ -1,0 +1,24 @@
+# CEEMSA
+
+> CEEMSA es una comercializadora mexicana de película estirable (playo, stretch film) para la industria, fundada en 2022 en el Estado de México. Entrega la película a sus clientes en comodato: el inventario queda en el almacén del cliente sin pagarse por adelantado, se mide el consumo con su tecnología Scallet y el cliente paga solo lo que usa.
+
+## Qué ofrece
+- Película estirable para emplayar tarimas, entregada en comodato dentro del almacén del cliente.
+- Sin pago por adelantado ni pedidos mínimos: se factura únicamente lo consumido.
+- Cortes cada 15 días; cada factura tiene 15 días de crédito.
+- Inventario siempre entre máximos y mínimos, con reabasto antes de que se acabe la película.
+- Reportes de consumo por minuto, hora o turno, con la frecuencia que el cliente prefiera.
+- Sus clientes con Scallet han reducido entre 7% y 20% su facturación de película estirable.
+
+## Scallet
+Scallet es la tecnología IoT (internet de las cosas) y el software que CEEMSA desarrolló, junto con el Instituto de Desarrollo de Robótica, para medir el inventario de película en el almacén del cliente. Una tarima inteligente pesa la película, envía cada lectura a la nube por WiFi, genera reportes y dispara el reabasto antes de llegar al mínimo.
+
+## Requisitos para el cliente
+- Conexión WiFi y un lugar fuera de rack donde se toman los rollos.
+- Promedio anual de compra de película, contrato de comodato y orden de compra trimestral.
+
+## Contacto
+- Sitio: https://ceemsa.mx
+- Teléfono y WhatsApp: +52 55 4044 2136
+- Correo: alejandro@ceemsa.mx
+- Responsable: Alejandro Bornacini, fundador
