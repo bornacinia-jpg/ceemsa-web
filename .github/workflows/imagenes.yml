@@ -1,0 +1,41 @@
+name: Traer imagenes del sitio anterior
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/imagenes.yml
+permissions:
+  contents: write
+jobs:
+  imagenes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar imagenes
+        run: |
+          mkdir -p img
+          base=https://dojnongma8.c37.airoapp.ai/assets/images
+          get() { curl -fsSL --retry 3 -o "img/$1" "$base/$2.png"; }
+          get logo.png f7c5eac48efa6fb91b3b5b7a0185b6f4
+          get cinta.png ae6fb9eb4f0aa31b635921f35f521b76
+          get sello-cascabel.png de82f1df8b114286d65dcc53cc5231d9
+          get maquina-arco.png 827edd535a64425536b55d509a3b39d6
+          get maquina-semi.png b28226260c5c2c5f7973df977d988b2a
+          get porta-rollo.png 5b60ec8ac9885deb77321cfaab7004ee
+          get kit-acero.png 31fd05fcb20f6dc0a5eeb56c8f13663c
+          get kit-poliester.png 0e95d3f355fa9d6adf0d4552503fb286
+          get selladora.png 0db8470885b6ba8840314ca75e957dc0
+          get bolsa-packing.png b52a9168b85a29cd6cf7be67c8ee89ad
+          ls -la img
+      - name: Optimizar tamano
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq pngquant >/dev/null
+          for f in img/*.png; do pngquant --force --skip-if-larger --quality=70-90 --output "$f" "$f" || true; done
+          ls -la img
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img
+          git commit -m "Imagenes de productos" || echo "Sin cambios"
+          git push
