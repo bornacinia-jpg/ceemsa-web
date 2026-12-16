@@ -1,6 +1,6 @@
 # CEEMSA
 
-> CEEMSA es una comercializadora mexicana de película estirable (playo, stretch film) para la industria, fundada en 2022 en el Estado de México. Entrega la película a sus clientes en comodato: el inventario queda en el almacén del cliente sin pagarse por adelantado, se mide el consumo con su tecnología Scallet y el cliente paga solo lo que usa.
+> CEEMSA es una comercializadora mexicana de película estirable (playo, stretch film) para la industria, fundada en 2022, con base en el Estado de México y servicio a clientes en toda la República Mexicana. Entrega la película a sus clientes en comodato: el inventario queda en el almacén del cliente sin pagarse por adelantado, se mide el consumo con su tecnología Scallet y el cliente paga solo lo que usa.
 
 ## Qué ofrece
 - Película estirable para emplayar tarimas, entregada en comodato dentro del almacén del cliente.
