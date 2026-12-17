@@ -19,6 +19,12 @@ Scallet es la tecnología IoT (internet de las cosas) y el software que CEEMSA d
 - Conexión WiFi y un lugar fuera de rack donde se toman los rollos.
 - Promedio anual de compra de película, contrato de comodato y orden de compra trimestral.
 
+## Guías
+- [Playo en consignación: cómo funciona](https://ceemsa.mx/playo-en-consignacion)
+- [Comodato, consignación o crédito: cómo comprar playo](https://ceemsa.mx/comodato-consignacion-credito-playo)
+- [Cómo reducir el consumo de playo](https://ceemsa.mx/como-reducir-consumo-de-playo)
+- [Qué es la película estirable (playo, poliestrech, stretch film)](https://ceemsa.mx/que-es-pelicula-estirable-playo)
+
 ## Contacto
 - Sitio: https://ceemsa.mx
 - Teléfono y WhatsApp: +52 55 4044 2136
